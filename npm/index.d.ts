@@ -36,6 +36,7 @@ declare module '@apiverve/nationaldebt' {
       perCapita:                      number | null;
       perCapitaFormatted:             null | string;
       population:                     number | null;
+      populationYear:                 number | null;
       publicDebtRatio:                number | null;
       perHousehold:                   number | null;
       perHouseholdFormatted:          null | string;
