@@ -67,6 +67,7 @@ class NationaldebtData {
   num? perCapita;
   String? perCapitaFormatted;
   num? population;
+  num? populationYear;
   num? publicDebtRatio;
   num? perHousehold;
   String? perHouseholdFormatted;
@@ -90,6 +91,7 @@ class NationaldebtData {
     this.perCapita,
     this.perCapitaFormatted,
     this.population,
+    this.populationYear,
     this.publicDebtRatio,
     this.perHousehold,
     this.perHouseholdFormatted,
@@ -114,6 +116,7 @@ class NationaldebtData {
       perCapita: json['perCapita'],
       perCapitaFormatted: json['perCapitaFormatted'],
       population: json['population'],
+      populationYear: json['populationYear'],
       publicDebtRatio: json['publicDebtRatio'],
       perHousehold: json['perHousehold'],
       perHouseholdFormatted: json['perHouseholdFormatted'],
