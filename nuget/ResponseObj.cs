@@ -65,6 +65,9 @@ namespace APIVerve.API.NationalDebt
         [JsonProperty("population")]
         public long? Population { get; set; }
 
+        [JsonProperty("populationYear")]
+        public long? PopulationYear { get; set; }
+
         [JsonProperty("publicDebtRatio")]
         public double? PublicDebtRatio { get; set; }
 
